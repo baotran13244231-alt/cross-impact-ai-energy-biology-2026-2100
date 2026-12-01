@@ -69,3 +69,13 @@ Bản lưu trữ nội bộ đã hoàn tất có SHA-256 `640551265c014bac720098
 The completed internal archive passed `validate.py self-check` and deterministic full-object checks before publication staging. The public copy was parsed again after sanitization and verified to contain 10 source records, 10 receipts, 90 reviews, 10 rebuttals, and 16 milestones.
 
 Bản lưu trữ nội bộ đã hoàn tất `validate.py self-check` và các kiểm tra xác định trên toàn bộ đối tượng trước khi dàn trang công khai. Bản công khai được parse lại sau khi làm sạch và xác nhận có 10 hồ sơ nguồn, 10 biên nhận, 90 phản biện, 10 giải trình và 16 mốc.
+
+## Bản biên tập trên Zenodo / Edited edition on Zenodo
+
+Bản biên tập **1.1.0-local**, được phát triển từ nguồn trong repository này, đã được lưu trên Zenodo. The edited edition **1.1.0-local**, derived from this repository, is archived on Zenodo.
+
+- DOI: [10.5281/zenodo.24715167](https://doi.org/10.5281/zenodo.24715167)
+
+DOI này định danh bản biên tập trên Zenodo, không phải các tệp nguồn giữ nguyên trong repository. Khi sử dụng nội dung đã biên tập, trích dẫn bản Zenodo; khi cần xác định chính xác nguồn, dẫn thêm commit Git tương ứng. Phạm vi quyền của bản Zenodo không thay đổi điều kiện tái sử dụng của repository hoặc tài liệu bên thứ ba.
+
+This DOI identifies the edited Zenodo edition, not the unchanged repository source files. Cite the Zenodo edition for the edited text and the relevant Git commit for exact source provenance. The Zenodo rights statement does not change this repository's or third-party reuse terms.
